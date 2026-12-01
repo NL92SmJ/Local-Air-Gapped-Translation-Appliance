@@ -73,6 +73,8 @@ The entire system runs locally on standard consumer/workstation hardware (e.g., 
 2. **Execution & Verification:** The backend processes the request through the local GPU pipeline, generates a confidence rating via the Judge LLM, and synthesizes speech using Piper.
 3. **Output & Logging:** The translated text appears on screen, audio plays automatically, and a timestamped entry is appended to the local audit protocol.
 
+<img width="957" height="984" alt="Screenshot from 2026-12-01 10-48-27" src="https://github.com/user-attachments/assets/31f22a98-3758-4419-9827-8f3f6b356b7c" />
+
 ---
 
 ## 5. Quickstart & Setup
@@ -90,7 +92,7 @@ The entire system runs locally on standard consumer/workstation hardware (e.g., 
 * `pip install gradio faster-whisper requests`
 
 ### Run the Application
-* `python app_stable.py`
+* `python app.py`
 * Access the local web interface at `http://127.0.0.1:7860`.
 
 ---
